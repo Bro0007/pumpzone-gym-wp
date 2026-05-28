@@ -1,0 +1,346 @@
+/*
+Theme name: Pump Zone
+*/
+
+* {
+    box-sizing: border-box;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    background-color: #0a0a0a;
+    z-index: 1000;
+    border-bottom: 1px solid #f2f2f2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+}
+
+.menu {
+    display: flex;
+    gap: 35px;
+}
+
+.menu a {
+    color: #f2f2f2;
+    text-decoration: none;
+    transition: color 0.6s ease-in-out;
+}
+
+.menu a:hover {
+    color: #ff1a1a;
+}
+
+.actions {
+    padding: 0 5px;
+}
+
+.actions button {
+    background-color: #0a0a0a;
+    border: 1px solid #f2f2f2;
+    color: #f2f2f2;
+    padding: 10px 40px;
+    transition: all 0.5s ease-in-out;
+    cursor: pointer;
+}
+
+.actions button:hover {
+    background-color: #990000;
+    border: 1px solid #f2f2f2;
+    color: #f2f2f2;
+    
+}
+
+section {
+    scroll-margin-top: 100px;
+}
+
+.logo img {
+    width: 60px;
+    height: auto;
+    display: block;
+}
+
+body {
+    background-color: #0a0a0a;
+    color: #f2f2f2;
+    margin: 0;
+}
+
+#intro {
+    position: relative;
+    min-height: 100vh;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    color: #f2f2f2;
+}
+
+#intro::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background-image: url(gym.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    filter: blur(6px);
+    transform: scale(1.1);
+
+    z-index: 0;
+}
+
+#intro::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.3);
+
+    z-index: 0;
+}
+
+#intro h1,
+#intro p,
+#intro .join-btn {
+    position: relative;
+    z-index: 1;
+}
+
+#intro h1 {
+    font-size: 64px;
+    font-weight: 900;
+    
+    color: #f2f2f2;
+
+    text-shadow: 
+    0 2px 6px rgba(0, 0, 0, 0.6),
+    0 6px 14px rgba(0, 0, 0, 0.5);
+}
+
+#intro p {
+    font-size: 24px;
+
+    color: #f2f2f2;
+    
+    text-shadow: 
+    0 2px 6px rgba(0, 0, 0, 0.6),
+    0 6px 14px rgba(0, 0, 0, 0.5);
+}
+
+.join-btn {
+    background-color: #0a0a0a;
+    border: 1px solid #f2f2f2;
+    color: #f2f2f2;
+    padding: 10px 40px;
+    transition: all 0.5s ease-in-out;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.join-btn:hover {
+    background-color: #990000;
+    border: 1px solid #f2f2f2;
+    color: #f2f2f2;
+}
+
+#prices {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    text-align: center;
+    padding: 40px;
+}
+
+#prices h2 {
+    width: 100%;
+    margin-bottom: 20px;
+    font-size: 42px;
+}
+
+#prices > div {
+    width: 250px;
+    background-color: #0a0a0a;
+    border: 1px solid #f2f2f2;
+    color: #f2f2f2;
+    padding: 20px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+#prices > div:hover {
+    transform: scale(1.08);
+    background-color: #990000;
+    box-shadow: 0 10px 25px rgba(255, 0, 0, 0.3);
+}
+
+#prices ul {
+    text-align: left;
+    padding-left: 20px;
+}
+
+#prices p {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+#prices > div.active {
+    transform: scale(1.1);
+    background-color: #ff1a1a;
+    border-color: #f2f2f2;
+}
+
+#about {
+    text-align: center;
+}
+
+#about h2 {
+    font-size: 42px;
+}
+
+#about p {
+    font-size: 24px;
+}
+
+#facilities {
+    text-align: center;
+}
+
+#facilities h2 {
+    font-size: 42px;
+}
+
+#facilities ul {
+    display: inline-block;
+    text-align: left;
+}
+
+#facilities li {
+    font-size: 24px;
+}
+
+#activities {
+    text-align: center;
+    overflow-x: auto;
+}
+
+#activities h2 {
+    font-size: 42px;
+}
+
+#activities table {
+    margin: 0 auto;
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 700px;
+}
+
+#activities th {
+    padding: 12px;
+    border-bottom: 1px solid #f2f2f2;
+    font-weight: 600;
+}
+
+#activities td {
+    padding: 10px;
+    border-bottom: 1px solid #f2f2f2;
+}
+
+#contact {
+    padding-bottom: 60px;
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+#contact h2 {
+    font-size: 42px;
+}
+
+#contact input,
+#contact textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    background-color: #0a0a0a;
+    border: 1px solid #f2f2f2;
+    color: #f2f2f2;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s ease-in-out;
+}
+
+#contact input:focus,
+#contact textarea:focus {
+    border-color: #ff1a1a;
+}
+
+#sent {
+    background-color: #0a0a0a;
+    border: 1px solid #f2f2f2;
+    color: #f2f2f2;
+    padding: 10px 40px;
+    cursor: pointer;
+    transition: all 0.5s ease-in-out;
+}
+
+#sent:hover {
+    background-color: #990000;
+}
+
+footer {
+    display: flex;
+    border-top: 1px solid #f2f2f2;
+    justify-content: space-between;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px; 
+    }
+
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+#intro h1 {
+    font-size: 42px;
+}
+
+#intro p {
+    font-size: 18px;
+}
+
+#prices > div {
+    width: 100%;
+    max-width: 300px;
+}
+
+#activities table {
+    font-size: 14px;
+}
+
+footer {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+}
